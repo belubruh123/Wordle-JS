@@ -1,46 +1,49 @@
-<style>
-    body,
-    html {
-      margin: 0;
-      padding: 0;
-      overflow: hidden;
-      width: 100%;
-      height: 100%;
-      background: black;
-    }
-    #mousePos {
-      position: absolute;
-      top: 5px;
-      left: 10px;
-      color: white;
-      font-family: monospace;
-      font-size: 14px;
-      background: rgba(0, 0, 0, 0.5);
-      padding: 4px 8px;
-      border-radius: 4px;
-      display: none;
-    }
-    #hoverInfo {
-      position: absolute;
-      top: 40px;
-      left: 10px;
-      color: #00ffcc;
-      font-family: monospace;
-      font-size: 13px;
-      background: rgba(0, 0, 0, 0.6);
-      padding: 6px 10px;
-      border-radius: 4px;
-      white-space: pre-line;
-      display: none;
-    }
-  </style>
-  
-  <div id="mousePos">x: 0, y: 0</div>
-  <canvas
-    id="canvasEl"
-    style="display: block; width: 100vw; height: 100vh"
-  ></canvas>
-  <div id="hoverInfo"></div>
-  
- 
-  
+<!DOCTYPE html>
+<html>
+  <head>
+    <style>
+      html {
+        background: black;
+        color: white;
+      }
+      #title {
+        color: rgb(161, 255, 243);
+      }
+      div {
+        border: 2px solid gray;
+        background: black;
+        width: 62px;
+        height: 62px;
+        display: flex;              
+        align-items: center;        
+        justify-content: center;    
+        font-size: 32px;        
+        font-weight: bold;          
+        text-transform: uppercase;  
+      }
+      div[color='green']{
+        background-color: rgb(102, 198, 102);
+        color: black;
+      }
+      div[color='yellow']{
+        background-color: rgb(255, 255, 0);
+        color: black;
+      }
+      div[color='gray']{
+        background-color: gray;
+      }
+      #gameBox {
+        width: 500px;
+        height: 500px;
+      }
+
+    </style>
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <h1 id='title'>My Wordle Game!</h1>
+  </head>
+  <hr>
+  <body>
+    <div id="gameBox"></div>
+    <script src='script.js'></script>
+  </body>
+</html>
